@@ -15,4 +15,14 @@ public class BookServiceImpl implements BookService {
         throw new UnsupportedOperationException("Unimplemented method 'getAllBooks'");
     }
     
-}
+    @Override
+    public BookResponse getBookById(Long id) {
+        // add logic to get a book by id
+        throw new UnsupportedOperationException("Unimplemented method 'getBookById'");
+    }
+
+    @Override
+    public void deleteBookById(Long id) {
+        // add logic to delete a book by id
+        throw new UnsupportedOperationException("Unimplemented method 'deleteBookById'");
+    }
