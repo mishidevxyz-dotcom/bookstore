@@ -22,6 +22,15 @@ public class BookController {
 
     @GetMapping
     //refactor to return response entity with pagination and sorting
+    // add documentation for the endpoint
+    /**
+     * Get all books with pagination and sorting options.
+     *
+     * @param page the page number (default is 0)
+     * @param size the number of items per page (default is 10)
+     * @param sort the sorting criteria (default is "id")
+     * @return a list of book responses
+     */
     public List<BookResponse> getAllBooks(int page, int size, String sort) {
         return this.bookService.getAllBooks(page, size, sort);
     }
